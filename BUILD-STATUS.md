@@ -29,3 +29,10 @@
 - Code license undecided (fonts are OFL). Ask before adding one.
 - A `min_font_pt` given as a huge number is refused, but the message prints the whole number.
 - Double-struck letters such as ℝ ℕ 𝔼 read back out of order from the PDF; bars whose titles use them are found by the fallback key.
+
+## Tracking downloads
+
+- GitHub counts every download of a release zip. The README links to `releases/latest/download/exam-reference-sheet.zip`, which always serves the newest release and is counted there.
+- Never replace a zip with `gh release upload --clobber`: replacing it resets its count to 0. Ship each update as a new release instead: `gh release create v0.1.1 dist/exam-reference-sheet.zip --title v0.1.1 --notes "..."`.
+- Total downloads across all releases: `gh api repos/jonathan10george/exam-reference-sheet/releases -q '[.[].assets[].download_count] | add'`
+- Page views, unique visitors, clones and referring sites (last 14 days, owner only): the repo's Insights > Traffic page, or `gh api repos/jonathan10george/exam-reference-sheet/traffic/views`.

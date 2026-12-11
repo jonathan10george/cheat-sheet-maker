@@ -11,7 +11,7 @@ A Claude skill that makes the one-page cheat sheet you're allowed to bring into 
 
 ## Quick start
 
-1. **Get the skill.** Download `exam-reference-sheet.zip` from [Releases](../../releases).
+1. **Get the skill.** [Download exam-reference-sheet.zip](https://github.com/jonathan10george/exam-reference-sheet/releases/latest/download/exam-reference-sheet.zip) (always the newest version).
 2. **Add it to Claude.** On claude.ai (Pro, Max, Team or Enterprise), go to Settings > Capabilities, turn on **Code execution and file creation**, then under Skills choose **Upload skill** and pick the zip.
 3. **Ask in one message.** Attach your notes and say the rules, and it builds the whole sheet without stopping:
 
