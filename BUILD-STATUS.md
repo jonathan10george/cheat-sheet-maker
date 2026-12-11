@@ -36,3 +36,7 @@
 - Never replace a zip with `gh release upload --clobber`: replacing it resets its count to 0. Ship each update as a new release instead: `gh release create v0.1.1 dist/exam-reference-sheet.zip --title v0.1.1 --notes "..."`.
 - Total downloads across all releases: `gh api repos/jonathan10george/exam-reference-sheet/releases -q '[.[].assets[].download_count] | add'`
 - Page views, unique visitors, clones and referring sites (last 14 days, owner only): the repo's Insights > Traffic page, or `gh api repos/jonathan10george/exam-reference-sheet/traffic/views`.
+
+## Commits
+
+- Commit as jonathan10george with no co-author lines, so the repo lists one contributor.
