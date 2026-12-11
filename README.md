@@ -1,4 +1,4 @@
-# exam-reference-sheet
+# cheat-sheet-maker
 
 A Claude skill that makes the one-page cheat sheet you're allowed to bring into an exam, **in one shot**. Send one message with your exam rules and notes, and get back a finished sheet: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source.
 
@@ -11,7 +11,7 @@ A Claude skill that makes the one-page cheat sheet you're allowed to bring into 
 
 ## Quick start
 
-1. **Get the skill.** [Download exam-reference-sheet.zip](https://github.com/jonathan10george/exam-reference-sheet/releases/latest/download/exam-reference-sheet.zip) (always the newest version).
+1. **Get the skill.** [Download exam-reference-sheet.zip](https://github.com/jonathan10george/cheat-sheet-maker/releases/latest/download/exam-reference-sheet.zip) (always the newest version).
 2. **Add it to Claude.** On claude.ai (Pro, Max, Team or Enterprise), go to Settings > Capabilities, turn on **Code execution and file creation**, then under Skills choose **Upload skill** and pick the zip.
 3. **Ask in one message.** Attach your notes and say the rules, and it builds the whole sheet without stopping:
 
