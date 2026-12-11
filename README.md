@@ -1,6 +1,6 @@
 # exam-reference-sheet
 
-A Claude skill that makes the one page or index card you're allowed to bring into an exam, **in one shot**. Send one message with your exam rules and notes, and get back a finished sheet: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source.
+A Claude skill that makes the one-page cheat sheet you're allowed to bring into an exam, **in one shot**. Send one message with your exam rules and notes, and get back a finished sheet: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source.
 
 <p>
 <a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="49%" alt="Bio final reference sheet, side 1"></a>
@@ -23,7 +23,7 @@ A Claude skill that makes the one page or index card you're allowed to bring int
 
 ## What to give it
 
-- **The exam rules:** how many pages or cards, one side or both, typed or handwritten, any minimum font size.
+- **The exam rules:** how many pages, one side or both, typed or handwritten, any minimum font size.
 - **Your material:** notes, and if your course allows sharing them with an AI tool, slides and graded exams or quizzes.
 - **Your weak spots:** say what you keep getting wrong, or let it find them in your graded work and study chats (below).
 
