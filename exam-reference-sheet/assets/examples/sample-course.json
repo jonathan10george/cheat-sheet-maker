@@ -1,0 +1,40 @@
+{
+ "format": "exam-reference-sheet/1",
+ "title": "ECON 101 MIDTERM",
+ "doc_title": "Econ 101 midterm reference sheet (sample)",
+ "rules": {"paper": "letter", "sides_allowed": 2, "mode": "typed", "min_font_pt": null},
+ "units": [
+  {"id": "u1", "name": "Weeks 1 to 3", "color": "yellow"},
+  {"id": "u2", "name": "Weeks 4 to 6", "color": "green"},
+  {"id": "u0", "name": "Exam habits", "color": "gray", "legend": false}
+ ],
+ "sides": [
+  {"label": "SIDE 1", "subtitle": "Markets and elasticity",
+   "blocks": [
+    {"type": "section", "title": "Read the question", "short": "Habits", "tag": "all", "unit": "u0"},
+    {"type": "rows", "source": "Syllabus, exam format",
+     "rows": ["“Shift” or “movement along”? → only a change in a **non-price** factor shifts a curve",
+              "“Elastic?” → compare **% change in Q** with **% change in P**",
+              "“Surplus or shortage?” → compare the price with **equilibrium**"]},
+    {"type": "section", "title": "Supply and demand", "short": "S and D", "tag": "W1 2", "unit": "u1"},
+    {"type": "figure", "src": "figures/supply-demand.svg", "alt": "Demand shifts right: price and quantity both rise", "source": "Lecture 3, slide 14"},
+    {"type": "item", "label": "Law of demand", "text": "price up → **quantity demanded** down, all else equal (a move **along** D).", "source": "Lecture 2, slide 6"},
+    {"type": "item", "label": "Shift, not move", "text": "a price change never shifts its own curve. !!Income, tastes, related prices, expectations, buyers!! shift **D**.", "kind": "trap", "source": "Lecture 2, slide 11; graded quiz 2"},
+    {"type": "item", "label": "Find a new equilibrium", "text": "1 which curve moves? 2 which way? 3 read the new **P** and **Q** where the curves cross.", "kind": "method", "source": "Lecture 3, slide 20"},
+    {"type": "section", "title": "Elasticity", "short": "Elasticity", "tag": "W3", "unit": "u1"},
+    {"type": "item", "label": "Price elasticity of demand", "text": "`|%ΔQ / %ΔP|`; above 1 = **elastic**, below 1 = **inelastic**, 1 = **unit elastic**.", "source": "Lecture 5, slide 4"},
+    {"type": "table", "source": "Lecture 5, slide 9", "unit": "u1", "widths": [0.34, 0.33, 0.33],
+     "rows": [["Demand is", "Price up →", "Revenue"], ["elastic", "Q falls a lot", "**falls**"], ["inelastic", "Q falls a little", "**rises**"], ["unit elastic", "same %", "unchanged"]]},
+    {"type": "box", "text": "Revenue test: price and revenue move **together** → demand is **inelastic**.", "source": "Lecture 5, slide 10"}
+   ]},
+  {"label": "SIDE 2", "subtitle": "Costs and market structure",
+   "blocks": [
+    {"type": "section", "title": "Costs", "short": "Costs", "tag": "W4 5", "unit": "u2"},
+    {"type": "item", "label": "Marginal cost", "text": "the cost of **one more** unit: `ΔTC / ΔQ`.", "source": "Lecture 8, slide 3"},
+    {"type": "item", "label": "MC crosses ATC", "text": "at the **minimum** of ATC, from below.", "kind": "trap", "source": "Lecture 8, slide 12; midterm 1 review"},
+    {"type": "section", "title": "Perfect competition", "short": "Competition", "tag": "W6", "unit": "u2"},
+    {"type": "item", "label": "Profit-maximizing output", "text": "produce where **P = MC**; shut down in the short run if P is below **minimum AVC**.", "kind": "method", "source": "Lecture 10, slides 5 to 8"},
+    {"type": "text", "text": "Long run: entry and exit push **profit to zero**, so P = minimum ATC.", "source": "Lecture 11, slide 2"}
+   ]}
+ ]
+}

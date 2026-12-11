@@ -1,0 +1,724 @@
+{
+ "format": "exam-reference-sheet/1",
+ "title": "STATS ### FINAL",
+ "doc_title": "Stats ### final notes",
+ "rules": {
+  "paper": "letter",
+  "sides_allowed": 2,
+  "mode": "typed"
+ },
+ "layout": {
+  "body_pt": 10.0,
+  "line_pt": 10.1
+ },
+ "units": [
+  {
+   "id": "u1",
+   "name": "Explore",
+   "color": "yellow"
+  },
+  {
+   "id": "u2",
+   "name": "Linear",
+   "color": "green"
+  },
+  {
+   "id": "u3",
+   "name": "Logistic",
+   "color": "blue"
+  },
+  {
+   "id": "u4",
+   "name": "Causal",
+   "color": "orange"
+  },
+  {
+   "id": "u5",
+   "name": "Inference",
+   "color": "purple"
+  },
+  {
+   "id": "u0",
+   "name": "General",
+   "color": "gray",
+   "legend": false
+  }
+ ],
+ "sides": [
+  {
+   "label": "SIDE 1",
+   "subtitle": "Spot the question, fill the template",
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Spot the question type",
+     "short": "Spot the type",
+     "tag": "read first",
+     "unit": "u0"
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "The question shows…",
+       "It’s… → go to"
+      ],
+      [
+       "`linear_reg`, “interpret”",
+       "**Linear** → 2"
+      ],
+      [
+       "“R-squared”, “variation”",
+       "**R²** → 2"
+      ],
+      [
+       "“R² of A ___ of B”",
+       "A adds x’s → **greater**"
+      ],
+      [
+       "“adj R² of A ___ of B”",
+       "**cannot be compared**"
+      ],
+      [
+       "`logistic_reg`, odds",
+       "**Logistic** → 3"
+      ],
+      [
+       "rates, threshold, ROC",
+       "**Classify** → 3"
+      ],
+      [
+       "CI, bootstrap",
+       "**CI** → 4"
+      ],
+      [
+       "H0, p-value, null dist.",
+       "**Test** → 4"
+      ],
+      [
+       "randomized, confounder",
+       "**Causal** → 5"
+      ],
+      [
+       "fix it / define / a plot",
+       "**6** / **7** / **8 to 12**"
+      ]
+     ],
+     "widths": [
+      0.54,
+      0.46
+     ]
+    },
+    {
+     "type": "box",
+     "text": "Every interpretation: **context + units**, “**predicted** … **on average**”, the right **direction** (higher / lower), y = the **response** (left of `~`). No guarantees: “will” is OK only with “on average”. “Causes” only for an RCT, or matching under its assumption."
+    },
+    {
+     "type": "table",
+     "rows": [
+      [
+       "",
+       "Linear",
+       "Logistic"
+      ],
+      [
+       "y",
+       "a number",
+       "0/1; 1 = **2nd level**"
+      ],
+      [
+       "slope b1",
+       "ŷ **+ b1** per +1 x",
+       "odds **× e^b1**"
+      ],
+      [
+       "prediction",
+       "ŷ in y’s units",
+       "probability, 0 to 1"
+      ],
+      [
+       "no effect",
+       "b = 0; CI holds 0",
+       "e^b = 1; e^CI has 1"
+      ],
+      [
+       "fit",
+       "R², adjusted R²",
+       "rates, ROC, AUC"
+      ]
+     ],
+     "widths": [
+      0.24,
+      0.36,
+      0.4
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Linear: say it right",
+     "short": "Linear words",
+     "tag": "slides 4 to 8",
+     "unit": "u2"
+    },
+    {
+     "type": "item",
+     "label": "Slope, one x",
+     "text": "“For each additional [unit of x], the model predicts [y] to be **[b1] [units] higher**, **on average**.” Negative b1 → “lower by |b1|”.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "2+ predictors",
+     "text": "start with “**Holding [all other predictors] constant**,” then the same sentence.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Dummy term",
+     "text": "`+` model: “Holding [x] constant, **[B] [cases] are predicted to have [y] [b] higher than [baseline] [cases]**, on average.” `*` model: “**At [x] = 0**, [B] …”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Intercept",
+     "text": "“[Baseline] [cases] with [every x] = 0 are predicted to have [y] of [b0], on average.” x = 0 impossible or ŷ absurd → also “**meaningless in context**”.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Baseline",
+     "text": "the level with **no row**; default = **first alphabetically** (“Gold” < “Green”). `fct_relevel(g, \"A\")` → A. Moving it changes the b’s, not ŷ.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Group only",
+     "text": "`y ~ g`, 2+ levels, y not logged: **b0 = the baseline’s mean**; each b = **its level’s mean − the baseline’s**, so a level’s mean = **b0 + its b**. Say it like the Dummy term, without “Holding”.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Interaction term",
+     "text": "!!a slope adjuster, not a slope!!: the `x` row = the **baseline’s** slope. “For [B] [cases], each additional [unit of x] predicts [y] higher by **[b1 + b(x:gB)]**, on average.”",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Predict",
+     "text": "dummy = 1 for its level, else 0; x + k → ŷ + **k × b1**. log(y) model: e^b = a **factor** on y.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Prediction",
+     "text": "“The model predicts [y] of [ŷ], **on average**, for a [case] with [x = value].”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Describe a link",
+     "text": "“[x] and [y] have a [positive / negative], [linear / curved], [strong / weak] relationship, [with an outlier at …].”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "R²",
+     "text": "“**[R²×100]% of the variability in [response] is explained by the model**.” Not accuracy, not about x.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "r vs R²",
+     "text": "one x: R² = r², r = ±√R² with the slope’s sign. Many x: !!√R² is not a correlation!!; r is for **2** numeric variables.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Adjusted R²",
+     "text": "**penalizes each predictor**: can fall, can be < 0; use it to compare and select. Add any predictor (even worthless) → R² **goes up**; adj R² “**cannot be compared**” without numbers.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Forward / backward",
+     "text": "from `y ~ 1` / the full model, add / drop the **one** predictor that raises adj R² most; **stop when no step raises it**. Greedy: may miss the best; **the two can differ**.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Overfitting",
+     "text": "fits the noise; judge on **test data** the fit never saw (in-sample looks too good).",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "True vs fitted",
+     "text": "y = β0 + β1x + ε is the **true, population** line; **ŷ** = b0 + b1x is the **estimate** from a sample (hat, no ε).",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "Logistic: say it right",
+     "short": "Logistic words",
+     "tag": "slides 9 to 11",
+     "unit": "u3"
+    },
+    {
+     "type": "item",
+     "label": "Setup",
+     "text": "y is a factor; **base level = 0 (“failure”)**. `estimate` is in **log-odds**: log(p/(1 − p)) = b0 + b1x.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Convert",
+     "text": "**odds = e^(log-odds)**; odds = p/(1 − p); **p = odds/(1 + odds)** = e^(b0 + b1x)/(1 + e^(b0 + b1x)).",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Slope",
+     "text": "“Holding [others] constant, a one-unit increase in [x] **predicts** an [increase / decrease] in the **odds** of [event] by a **multiplicative factor of e^b1** ≈ [factor], on average.” % change in odds = (e^b1 − 1) × 100%: 0.75 → **25% lower**.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Dummy term",
+     "text": "“Holding [x] constant, the predicted **odds** of [event] for [B] are **e^b ≈ [factor] times** those for [baseline], on average.”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Not probability",
+     "text": "b1 is a change in **log-odds**. !!Never “probability rises by b1”!!, never “odds rise by b1”.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Intercept",
+     "text": "e^b0 = **odds**; **p = e^b0/(1 + e^b0)**: “When [every x] = 0, the model predicts that the **probability** of [event] is [p].”",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Prediction",
+     "text": "“the model predicts the **probability** that [event] is [p-hat]”; “a [%] chance” is fine; not “[%] of the [case]”, not a count.",
+     "kind": "method"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      "**Table**: rows = **actual**, columns = **predicted**. Positive = the event (**2nd level**) unless the question names one. R’s `count()` prints the **1st level’s rows first**.",
+      "**TPR** = sensitivity = TP/(TP + FN): actual positives **caught**.",
+      "**FNR** = FN/(TP + FN) = 1 − TPR: actual positives **missed**.",
+      "**FPR** = FP/(FP + TN) = 1 − specificity: actual negatives **wrongly flagged**.",
+      "**TNR** = specificity = TN/(FP + TN): actual negatives **correct**.",
+      "**Denominator** = the **actual** row’s total (each row’s rates sum to 1), !!never a predicted column!!.",
+      "**Predict** the event if p > **threshold** t (default 0.5), else the other level. t is not α.",
+      "**Raise t** → fewer predicted positives: TPR, FPR **stay or fall**; FNR, TNR **stay or rise**. **Lower t** → the reverse.",
+      "**ROC**: one point per t at (FPR, TPR); **top left = best**, diagonal = chance (AUC 0.5). Pick the **higher AUC**; !!AUC is not R²!!."
+     ]
+    },
+    {
+     "type": "item",
+     "label": "Logistic CI",
+     "text": "exponentiate both ends → CI for the odds factor; **contains 1** → no discernible association.",
+     "kind": "method"
+    },
+    {
+     "type": "section",
+     "title": "Inference: say it right",
+     "short": "Inference words",
+     "tag": "sl. 14 to 17",
+     "unit": "u5"
+    },
+    {
+     "type": "item",
+     "label": "Parameter",
+     "text": "Greek, no hat (β1, μ, p) = **population**; b1, x-bar, p-hat = sample. CIs and H0 are about the **population**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "CI, slope",
+     "text": "“We are [L]% confident that for each additional [unit of x], the model predicts [y] to be higher, on average, by [low] to [high] [units].”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "CI, A − B",
+     "text": "“We are [L]% confident that the mean [y] of all [A] is [low] to [high] [units] **higher than** [B].”",
+     "kind": "method",
+     "keep_lines": true
+    },
+    {
+     "type": "item",
+     "label": "Bootstrap meaning",
+     "text": "“[L]% of the **bootstrap estimates** lie between [low] and [high].” !!Not the data!!; use the level in the code.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Percentiles",
+     "text": "cut (100 − L)/2 % off each end, e.g. 80% → (10th, 90th). **Higher level → wider.**",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Bootstrap sample",
+     "text": "**same n**, drawn **with replacement**, only original values (repeats OK). `reps = 1000` → 1,000 samples.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Hypotheses",
+     "text": "H0: [parameter] = [null value], “no difference / no relationship”. HA: ≠, or > / < if the claim has a direction. Say it about **all** [population].",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "p-value sentence",
+     "text": "“**If [H0] were true**, the probability of an estimate **as or more extreme** than [observed] is [p].” !!Not P(H0 is true)!!.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Decide",
+     "text": "p < α → **reject H0**: “the data provide **discernible** evidence that [HA]”. p ≥ α → **fail to reject H0**: “…do **not** provide discernible evidence that [HA]”; the jury’s out.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Never",
+     "text": "“accept H0”, “reject HA”, “evidence H0 is true”, “prove”. α is set **before** looking (0.05; never 50%).",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Tails",
+     "text": "**far out in HA’s direction → small p → reject**; center or the other tail → large p. HA ≠ → count **both** tails (z = 0 → p = 1).",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "CI vs test",
+     "text": "the (1 − α) CI misses the null value when the two-sided test rejects at α: they agree.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Errors",
+     "text": "**Type 1** (false +, rate α): “jump the gun”. **Type 2** (false −): “avoid the new”.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "SE",
+     "text": "SD of the sampling (bootstrap) distribution. Proportion √(p(1 − p)/n); mean s/√n. **Noisier → bigger; 4× the data → half.**",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "Causal: say it right",
+     "short": "Causal words",
+     "tag": "slides 12, 13",
+     "unit": "u4"
+    },
+    {
+     "type": "item",
+     "label": "Letters",
+     "text": "Z = treatment (1/0), X = covariates (**pre-treatment**), Y = outcome.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Observational",
+     "text": "the researcher didn’t assign Z → groups differ on X → a naive difference in means is **not causal**: say “**associated with**”.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Randomized (RCT)",
+     "text": "random Z **balances X on average**, measured or not: “Receiving [Z] **causes** an estimated [|b1|] [unit] [increase / decrease] in [Y] compared to [control], on average.”",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Y ~ Z",
+     "text": "b0 = **control mean** of Y; b1 = **treated mean − control mean** = the estimated effect.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Balance table",
+     "text": "(“Table 1”) covariate means or proportions by group. **Similar → randomization worked**. Imbalanced → put that X in the model, or re-randomize.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Confounder",
+     "text": "**affects both** Z and Y. Any covariate is a candidate.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Add X in an RCT",
+     "text": "estimate about the **same**, **SE smaller**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Matching",
+     "text": "pair each treated unit with similar controls, drop the unmatched, compare. Many X → **curse of dimensionality**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Propensity score",
+     "text": "e(X) = **P(Z = 1 | X)** from a logistic regression Z ~ X; match on that one number. RCT: e(X) = 0.5.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "The catch",
+     "text": "both need **no unmeasured confounders** (untestable); use only pre-treatment X. RCT limits: generalizability, cost, ethics.",
+     "kind": "trap"
+    }
+   ]
+  },
+  {
+   "label": "SIDE 2",
+   "subtitle": "Fix it, define it, read the picture",
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Stat doctor: what’s wrong?",
+     "short": "Stat doctor",
+     "tag": "",
+     "unit": "u0"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      "**Flipped variables?** y = left of `~`; R² is about y.",
+      "**“y will …”, no “on average”** → causal-sounding, a guarantee: “predicts … on average”.",
+      "**Logistic b1 as “probability”** → odds × e^b1.",
+      "**e^b0 = p?** No, odds: p = e^b0/(1 + e^b0).",
+      "**Interaction term as a slope** → add it to b1.",
+      "**Dummy “per unit”** → a gap vs the baseline.",
+      "**AUC called R²** → AUC rates classification.",
+      "**CI about the data** → the parameter, or L% of the **bootstrap estimates**; L from the code.",
+      "**p = P(H0 true)?** → P(this extreme or more |⁠ H0).",
+      "**“reject HA”, “accept H0”, α = 50%** → fail to reject H0.",
+      "**r of 3 variables, √R² of many x** → r is for 2 numerics.",
+      "**“Causes”, naive diff.** → “associated with”."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Define it in one line",
+     "short": "Definitions",
+     "tag": "say these",
+     "unit": "u0"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      "**Computational reproducibility**: same data + code → same tables, figures.",
+      "**Scientific replicability**: new team, new data → broadly the same conclusions.",
+      "**Observational data**: collected without researchers intervening.",
+      "**Quantile q%**: q% of values fall below it.",
+      "**ROC curve**: visualizes classification accuracy at every threshold 0 to 1, as (FPR, TPR).",
+      "**Discernibility level α**: the p-value cutoff.",
+      "**Sampling uncertainty**: how estimates vary across datasets.",
+      "**Bootstrap distribution**: how estimates vary across datasets resampled with replacement.",
+      "**Null distribution**: how estimates would vary **if H0 were true**.",
+      "**p-value**: P(this extreme or more | H0 true).",
+      "**Type 1 / 2**: reject a true H0 (false +) / fail to reject a false one (false −)."
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Explore: plot → numbers",
+     "short": "Explore",
+     "tag": "sl. 2, 3",
+     "unit": "u1"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_box.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_shapes.png"
+    },
+    {
+     "type": "item",
+     "label": "Mean vs median",
+     "text": "the mean is pulled **toward the tail**. Median and IQR resist outliers; mean and SD don’t.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "SD",
+     "text": "more spread around the mean = bigger SD; a bell’s min to max ≈ **6 SD**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Quantiles",
+     "text": "Q1 = 25%, Q3 = 75%; a q% quantile with q < 50 is **below the median**.",
+     "kind": "fact"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_corr.png"
+    },
+    {
+     "type": "item",
+     "label": "Correlation r",
+     "text": "**strength and direction of a LINEAR** link between 2 numeric variables; −1 to 1, no units; outliers move it.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Pick a plot",
+     "text": "1 numeric: histogram, density, boxplot. 1 categorical: bar, pie, waffle. Numeric by group: side-by-side boxplots, densities, facets **stacked to share one x-axis**. 2 numeric: scatter. 2 categorical: stacked bars.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Bars",
+     "text": "dodged, stacked = counts; filled (bars all reach 1) = each count ÷ its group’s total. Judge a relationship by **proportions**, not counts. Bars total < n → **NAs dropped**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Anscombe",
+     "text": "same summaries, different data → **always plot it**.",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "Model pictures",
+     "short": "Model pictures",
+     "tag": "slides 4 to 8",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_models.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_coef.png"
+    },
+    {
+     "type": "item",
+     "label": "Read the gaps",
+     "text": "gap between two lines = upper’s dummy − lower’s (baseline = 0): b2, |⁠b3|, b2 − b3. Additive: same at every x. Interaction: **at x = 0 only**; slopes differ by the interaction terms.",
+     "kind": "fact"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_resid.png"
+    },
+    {
+     "type": "item",
+     "label": "Least squares",
+     "text": "minimizes the **sum of squared residuals**; outliers pull the line.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Squash rule",
+     "text": "y’s histogram = points pushed onto the y-axis, **x’s onto the x-axis**. Residual **y − ŷ**: above the line → +; rank by |y − ŷ|; they center at 0. **Two humps → a missing group variable.**",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Grey band",
+     "text": "the line’s **uncertainty**; shrinks as n grows. Beyond the observed x = **extrapolation**.",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "Logistic pictures",
+     "short": "Logistic pictures",
+     "tag": "slides 9 to 11",
+     "unit": "u3"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_logit.png"
+    },
+    {
+     "type": "item",
+     "label": "Match S-curves",
+     "text": "b1 > 0 rises, **b1 < 0 falls**; bigger |b1| = steeper; **crosses p = 0.5 at x = −b0/b1**; very negative b0 → p tiny at x = 0 (b1 > 0: shifted right); + binary z → two shifted curves.",
+     "kind": "fact"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_roc.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_conf.png"
+    },
+    {
+     "type": "section",
+     "title": "Causal picture",
+     "short": "Causal picture",
+     "tag": "slides 12, 13",
+     "unit": "u4"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_causal.png"
+    },
+    {
+     "type": "section",
+     "title": "Inference pictures",
+     "short": "Inference pictures",
+     "tag": "slides 14 to 17",
+     "unit": "u5"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_boot.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_null.png"
+    },
+    {
+     "type": "item",
+     "label": "Shuffle test",
+     "text": "permute to break any link → null distribution **centered at the null value**; locate the observed estimate. Bootstrap (no `hypothesize()`) → centered at the **estimate**.",
+     "kind": "fact"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_clt.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/st_normal.png"
+    },
+    {
+     "type": "item",
+     "label": "Read R",
+     "text": "`pnorm(z, 0, 1, lower.tail = FALSE)` = area to the **right** of z (default: **left**); two-sided p = `2 * pnorm(-abs(b1), 0, SE)`. `qnorm(0.975)` = 1.96: 97.5% below it. z = (estimate − null)/SE, SE = `std.error`.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "t test",
+     "text": "one mean: (x-bar − μ0)/(s/√n) ~ **t, n − 1 df** (s varies too); CI x-bar ± t* × s/√n.",
+     "kind": "fact"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,670 @@
+{
+ "format": "exam-reference-sheet/1",
+ "title": "BIO ### FINAL",
+ "doc_title": "Bio ### Final notes",
+ "rules": {
+  "paper": "letter",
+  "sides_allowed": 2,
+  "mode": "typed"
+ },
+ "layout": {
+  "body_pt": 9.5,
+  "line_pt": 10.0
+ },
+ "units": [
+  {
+   "id": "u1",
+   "name": "Midterm 1",
+   "color": "yellow"
+  },
+  {
+   "id": "u2",
+   "name": "Midterm 2",
+   "color": "green"
+  },
+  {
+   "id": "u3",
+   "name": "Midterm 3",
+   "color": "blue"
+  },
+  {
+   "id": "u4",
+   "name": "Lab",
+   "color": "orange"
+  },
+  {
+   "id": "u5",
+   "name": "Paper",
+   "color": "purple"
+  }
+ ],
+ "sides": [
+  {
+   "label": "SIDE 1",
+   "subtitle": "Lessons 1 to 20, 23",
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Controls",
+     "short": "Controls",
+     "tag": "L2 7 14",
+     "unit": "u1"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/western.png"
+    },
+    {
+     "type": "item",
+     "label": "Purpose before sign",
+     "text": "do I expect a signal from this tube? **Yes = positive**, **no = negative**. Cells WITHOUT the receptor = negative.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "β-actin",
+     "text": "**loading control**: the blot worked, equal bands = same amount loaded. The positive control for your target is a sample **known to contain it**, same antibody.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Injected-mRNA control",
+     "text": "**mRNA of random sequence**, same size, not coding for the protein. Say mRNA, not protein.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Pick the technique",
+     "short": "Technique",
+     "tag": "L7 8 14",
+     "unit": "u1"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      "Protein size, more or less → **Western**. Amount in a fluid → **ELISA**",
+      "Which cells have the protein → **IHC**; cell TYPE = 2 antibodies, colors **merged**",
+      "Is the mRNA made? → **RT-PCR** (how much), **in situ hybridization** (which cells)",
+      "Gene there, bigger? → **PCR + gel**. One base → **Sanger only**",
+      "**Base pairing** needed: in situ, PCR, RT-PCR, Sanger, CRISPR. Antibody tools: none"
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Proteins, cells, DNA",
+     "short": "Proteins",
+     "tag": "L3 4 5 11",
+     "unit": "u1"
+    },
+    {
+     "type": "item",
+     "label": "Mutant bar chart",
+     "text": "a residue matters if activity CHANGES, lower OR **higher**; same as wild type = not needed. ‘Most critical’ = only the bars near **0**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "ade2",
+     "text": "**nonfunctional** enzyme → **red** colony; wild type white.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Either one",
+     "text": "**circular DNA, no histones** = a bacterium **OR** a mitochondrion / chloroplast. Linear + histones = eukaryotic nucleus.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Secreted, membrane, lysosome protein: all 3",
+     "text": "1 made on an **RER-bound** ribosome (not free, not both) 2 ER → **Golgi** → vesicle → destination 3 N-terminal **signal peptide** + a **localization sequence**.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Central dogma by hand",
+     "short": "Dogma",
+     "tag": "L9 10 24",
+     "unit": "u1"
+    },
+    {
+     "type": "item",
+     "label": "Find the ORF",
+     "text": "read EACH strand 5'→3' (bottom one right to left). Coding strand has 5' **ATG** then an in-frame **TAA / TAG / TGA**.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Reading frames",
+     "text": "**6** if the coding strand is unknown; **3** once the promoter names it; **1** once you find the start codon.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Translate",
+     "text": "from the first **AUG** in triplets to the stop. The codon count includes the stop: **amino acids = codons − 1**. 5' → N-terminus.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Insert / delete",
+     "text": "coding region, NOT a multiple of 3 = **frameshift**: before it unchanged, after it all changed. Early stop only if the NEW frame has one. Promoter, UTR, intron: no frameshift.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Antisense",
+     "text": "an oligo must be **complementary + antiparallel** to the mRNA; a copy of the coding strand cannot bind. Blocks **translation** of that one mRNA.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Cloning",
+     "short": "Cloning",
+     "tag": "L15 Labs 3-5",
+     "unit": "u2"
+    },
+    {
+     "type": "item",
+     "label": "Phosphatase",
+     "text": "**VECTOR only**: takes its **5' phosphates**, so ligase cannot close an empty vector. The insert keeps its own.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "How sure?",
+     "text": "grows on ampicillin = a **vector**. White = insert **probable**. Digest giving **2 bands** = proof.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Plates",
+     "text": "blue AND white both have working **AmpR**. No ligase → few, all **blue**. No live cells or no vector → **none**. No X-gal → all **white**.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Replication",
+     "short": "Replication",
+     "tag": "L16",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/fork.png"
+    },
+    {
+     "type": "item",
+     "label": "Leading or lagging",
+     "text": "new 3' end **toward** the fork = leading, **away** = lagging. In a bubble the lagging strands are **diagonal**.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Telomerase",
+     "text": "own **RNA template**, adds **DNA** nucleotides (dNTPs). Without it the cell **stops dividing but does not die**; germ line, stem cells, cancer keep it ON.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "PCR + primers",
+     "short": "PCR",
+     "tag": "L17",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/primer.png"
+    },
+    {
+     "type": "item",
+     "label": "Primers, any drawing",
+     "text": "each primer = first bases from a **5' end of the TARGET**, one per strand, read 5'→3'. Strands can be drawn **flipped**; boxed target → start at the **box edges**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Count pairs",
+     "text": "write each product as (left end, right end). **1 product = 1 pair**; a shared primer never merges two: coding, transcribed, transcribed + promoter = **3 pairs**.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Live cell only, not PCR",
+     "text": "**NTPs**, primase, helicase, SSBP, topoisomerase, ligase, Okazaki fragments. PCR: heat, DNA primers, dNTPs.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Parts of a gene",
+     "short": "Gene parts",
+     "tag": "L18 22 24",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/gene.png"
+    },
+    {
+     "type": "item",
+     "label": "Regions = what a PCR product holds",
+     "text": "**Protein-coding** (ORF) = start → stop codon, both in, no UTRs. **Transcribed** = +1 → end of the 3' UTR. **+ regulatory** adds the promoter. Poly-A tail: in NO PCR product.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "What is where",
+     "text": "promoter **DNA only**; introns DNA + pre-mRNA; UTRs are exon, **not translated**; cap and poly-A tail are added to the RNA, **not in DNA**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "+1 to the start codon",
+     "text": "= **5' UTR**, never promoter. An ATG before +1 is not in the mRNA.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Two names",
+     "text": "+1 = transcription start. Start / stop **codon** = translation. Transcription stop = end of the mRNA.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Bacterial mRNA",
+     "text": "operon = 1 promoter, 1 transcript; each gene its own **RBS** + start + stop. **No cap, no poly-A, no splicing**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Intron insertion",
+     "text": "genomic PCR **bigger**; mRNA, cDNA and protein the **same**. Splice-site mutation: mRNA **longer**, protein shorter or none.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Transcription",
+     "short": "Transcription",
+     "tag": "L18 19",
+     "unit": "u2"
+    },
+    {
+     "type": "item",
+     "label": "Which strand is the template?",
+     "text": "promoter boxes (−35 TTGACA, −10 TATAAT; TATA) read 5'→3' on the **coding** strand, and RNA polymerase moves −35 → −10 → +1. The other strand is the template.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "RNA polymerase",
+     "text": "binds **double-stranded** DNA, no primer. Consensus = most common base at each spot; closest to it → highest **basal** transcription.",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "lac + trp operons",
+     "short": "Operons",
+     "tag": "L19",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/ops.png"
+    },
+    {
+     "type": "item",
+     "label": "When you draw it",
+     "text": "**CRP site** upstream of the promoter; promoter ends AT +1; **operator** (not ‘operon’) starts before +1 and runs **past** it; write **RNA polymerase** in full; bound proteins touch the DNA.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Mutants",
+     "text": "no repressor, or an operator it cannot bind → **never repressed**. Repressor cannot bind its ligand → lac **never on**, trp **never off**. CRP broken → **basal at best**. **Promoter** cannot bind RNA polymerase → never on.",
+     "kind": "method"
+    },
+    {
+     "type": "section",
+     "title": "9 levels: which step?",
+     "short": "9 levels",
+     "tag": "L20 23",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/levels3.png"
+    },
+    {
+     "type": "item",
+     "label": "Method",
+     "text": "1 cross out every level the stem calls **equal** (same transcription rate → not 1, 2) 2 find the last NORMAL molecule 3 name what comes after it, **exact names**.",
+     "kind": "method"
+    },
+    {
+     "type": "rows",
+     "rows": [
+      "RT-PCR amount differs (more, less, none) → **1, 2 or 5**",
+      "RT-PCR band a different SIZE → **3**",
+      "RT-PCR same, Western differs → **6 or 8** first; 4, 7 fit too",
+      "siRNA, mRNA unchanged → **6**",
+      "Protein there, wrong place → **9**",
+      "Pre-transcriptional: **1**. Post-translational: **7, 8, 9**"
+     ]
+    },
+    {
+     "type": "section",
+     "title": "Same DNA, different cells",
+     "short": "Same DNA",
+     "tag": "L20 23",
+     "unit": "u2"
+    },
+    {
+     "type": "item",
+     "label": "Three gels",
+     "text": "genomic **PCR**: band in EVERY tissue. **RT-PCR**, **Western**: ONLY where expressed (β-actin in every lane). Draw bands level with the **positive control**; negative control: never a target band.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Gene never on in a cell",
+     "text": "its **specific transcription factors** differ and/or its promoter is **highly methylated**: mark both if offered. Same in ALL cells: genes, control elements, **general** factors.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Methylated promoter",
+     "text": "OFF there: no RT-PCR or Western band; genomic PCR still there. Mark only the **C** of each 5' CG 3', both strands, never the G.",
+     "kind": "trap"
+    }
+   ]
+  },
+  {
+   "label": "SIDE 2",
+   "subtitle": "Lessons 21 to 35, paper",
+   "blocks": [
+    {
+     "type": "section",
+     "title": "Translation",
+     "short": "Translation",
+     "tag": "L21 22",
+     "unit": "u2"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/transl.png"
+    },
+    {
+     "type": "item",
+     "label": "Peptide bond",
+     "text": "made by **rRNA**, **no GTP**: paid by the tRNA charging bond (**ATP**). Elongation = **2 GTP** per amino acid.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Initiation",
+     "text": "BOTH: **proteins + GTP**, start codon in the **P site**. Bacteria only: **ribosome binding site**. Eukaryotes only: scan from the **5' cap** to the first AUG.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "How many RBS?",
+     "text": "**one per protein-coding gene**: a 3-gene operon mRNA has 3. Eukaryotic mRNA none, so usually one protein.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Termination",
+     "text": "stop codon in the A site → **release factor, a protein**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Anticodon",
+     "text": "antiparallel: codon 5' GAU 3' pairs anticodon 3' CUA 5'; the amino acid comes from the **codon**. **Wobble** = anticodon 5' with codon 3' base only: one tRNA reads 2 codons only if they differ at the **3' base**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Noncoding RNA",
+     "text": "only **mRNA** codes; tRNA and rRNA fold by **base pairing within the strand**, never disulfides.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "DNA tools + vectors",
+     "short": "DNA tools",
+     "tag": "L25 26 27",
+     "unit": "u3"
+    },
+    {
+     "type": "item",
+     "label": "Sanger",
+     "text": "template + **ONE primer** + polymerase + dNTPs + a little **ddNTP** (no OH at **2' and 3'** → stops). Every product: primer at its **5'** end, ddNTP at its **3'**. Read the gel **bottom up = 5'→3'**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "CRISPR",
+     "text": "needs **BOTH** Cas9 (protein) + guide RNA. No template → **NHEJ** → indels → **knockout** (BCL11A off → fetal hemoglobin on). **Donor template** → **HDR** → write in a sequence.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Copying is not expressing",
+     "text": "an **ori only copies** the plasmid. To express: **host** promoter → start codon → **MCS** → stop codon → host transcription stop, insert in frame. Bacteria also need an **RBS** and **cDNA** (no splicing).",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Construct in a cell",
+     "text": "usually NOT built into the chromosome: it is read where it sits and copied only if it has an **ori** the host recognizes.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Reporter",
+     "text": "your gene’s **enhancers + promoter** + GFP’s **coding region**; **basal** = promoter only. Delete one: falls → **activator** site, rises → **repressor**, unchanged → not used there. Add one: ON in a cell type → an **activator** made there; OFF → a **repressor**.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Expression in ONE neuron type",
+     "text": "add an **enhancer** that binds TFs made **only in that cell type**; the enhancer is in every cell, the TFs are not. Promoter, vector parts, stop: **not** specific.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Leghemoglobin in yeast: the 5 blanks",
+     "text": "1 make cDNA from the plant’s **mRNA** 2 PCR primers add **restriction sites** to the ends 3 digest, then **ligate** into a yeast expression vector 4 **transform** yeast, keep the cells that grow in zeocin 5 **express** it from the yeast **AOX1 promoter** with methanol.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "That zeocin step",
+     "text": "**selection**, not screening and not both. Check a clone by **sequencing across the vector and ORF borders**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Why yeast can make it",
+     "text": "its machinery reads the **AOX1 regulatory regions** + the **leghemoglobin coding region**. NOT the leghemoglobin regulatory regions, NOT the AOX1 ORF.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Signaling",
+     "short": "Signaling",
+     "tag": "L28",
+     "unit": "u3"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/signal.png"
+    },
+    {
+     "type": "item",
+     "label": "GPCR chain",
+     "text": "ligand → GPCR changes shape → G protein swaps GDP for **GTP** → G protein-GTP turns on **adenylyl cyclase** (ATP → **cAMP**) → **PKA** → response. Break any link (GDP-only G protein, dead PKA, cyclase inhibitor) → **less** response.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "RTK chain",
+     "text": "dimerize → each kinase puts P on its **PARTNER’s** tyrosines → **Ras-GTP** → Raf (MAPKKK) → MEK (MAPKK) → ERK (MAPK) → nucleus. All three are kinases; MEK is the middle; only ERK enters the nucleus.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Who gets the P?",
+     "text": "a monomer GETS P only if it still has its P sites and its **partner’s kinase** works; judge each monomer, mixed pairs too. Both lack the kinase or the P sites → **no P**: the ligand still binds, nothing is relayed.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Block one step",
+     "text": "everything **downstream** drops, upstream unchanged (inhibit MAPK → MAPKKK, MAPKK unchanged). Ras stuck ON → inhibit **Raf or MEK**, not the receptor. **ERK feeds back and inhibits Raf, MEK**. **pERK** band = phosphorylated = active; ERK band = not phosphorylated.",
+     "kind": "method"
+    },
+    {
+     "type": "item",
+     "label": "Gain vs loss",
+     "text": "active with NO signal (always-on kinase, Ras that can’t hydrolyze GTP) → **gain** → ONE allele enough (dominant). Just broken (can’t bind ligand or dimerize, nonsense, dead kinase) → **loss** → needs both (recessive). Nonsense in both Raf alleles → **less** division; RSK always on, heterozygous → **more**.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Neurons",
+     "short": "Neurons",
+     "tag": "L29",
+     "unit": "u3"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/ap2.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/syn.png"
+    },
+    {
+     "type": "item",
+     "label": "Who decides",
+     "text": "the **receptor** on the next cell, not the transmitter. Gradients: **Na+, Ca2+, Cl−** high OUTSIDE, **K+** high INSIDE.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "‘Directly’ inhibit a neuron",
+     "text": "open Cl− or K+ channels **on that neuron**. Exciting a different, inhibitory neuron is not direct. Stimulating it less is not inhibiting it.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "At the terminal",
+     "text": "action potential → voltage-gated **Ca2+** channels → Ca2+ in → **synaptotagmin** → vesicles fuse → **neurotransmitter** crosses. The action potential itself never crosses.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Channelopathy",
+     "text": "outcome depends on **gain vs loss**, **which ion**, and whether the neuron is **excitatory or inhibitory**. NOT ‘dominant = more excitable’.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Shifted Na+ channel",
+     "text": "opens at a more **negative** potential → **MORE** excitable; more positive → less.",
+     "kind": "trap"
+    },
+    {
+     "type": "section",
+     "title": "Energy",
+     "short": "Energy",
+     "tag": "L30 31 32",
+     "unit": "u3"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/energy4.png"
+    },
+    {
+     "type": "figure",
+     "src": "../../../engine/fig/etc3.png"
+    },
+    {
+     "type": "item",
+     "label": "Where is CO2 released?",
+     "text": "**ONLY** pyruvate oxidation + citric acid cycle. Not glycolysis, not oxidative phosphorylation, not Calvin (it **fixes** CO2). Not offered → **none of these**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Inner membrane",
+     "text": "complexes that oxidize carbon compounds AND pump H+ = **citric acid cycle + ETC**, never glycolysis.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Poisons",
+     "text": "**cyanide** blocks e− → O2: carriers stay reduced, no NAD+, cycle stops, ATP ↓. **Thermogenin** lets H+ skip ATP synthase → ATP ↓, **heat ↑**, ETC keeps running.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Isolated organelle",
+     "text": "mitochondria alone → add **pyruvate**; cytoplasm alone → add **glucose**. Given **NADH + O2 + ADP**, they make ATP with no pyruvate.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Spring, no leaves yet",
+     "text": "energy comes from **cellular respiration** of stored sugar; photosynthesis has not restarted.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Opposites",
+     "text": "respiration: catabolic, **−ΔG**, OXIDIZES carbon. Photosynthesis: anabolic, **+ΔG**, REDUCES carbon. One half wrong → the whole choice is wrong.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "ATP hydrolysis",
+     "text": "**−ΔG**, yet still needs activation energy; **coupled** to a +ΔG step → overall −ΔG.",
+     "kind": "fact"
+    },
+    {
+     "type": "section",
+     "title": "The paper",
+     "short": "Paper",
+     "tag": "L35",
+     "unit": "u5"
+    },
+    {
+     "type": "item",
+     "label": "Story",
+     "text": "129S2 mice form **cystine** bladder stones on their own, C57BL/6J do not: urine high in cystine, ornithine, lysine, arginine = **cystinuria**. Type A = **SLC3A1** → **rBAT**; type B = SLC7A9 → b0,+AT. Together: the kidney transporter that takes cystine back up.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Figure 4 = which level?",
+     "text": "Slc3a1 **mRNA normal** (RT-qPCR) but rBAT **protein gone** (Western + IHC) → not 1 to 5 → **6, 7, 8 or 9**.",
+     "kind": "trap"
+    },
+    {
+     "type": "item",
+     "label": "Figure 5",
+     "text": "Sanger: one **G → A missense** at a conserved residue. The substrain without it has rBAT and no stones.",
+     "kind": "fact"
+    },
+    {
+     "type": "item",
+     "label": "Sort each claim",
+     "text": "**result** = you can point at it; **interpretation** = fits several results; **mechanism** = proposed, not tested. Loading controls HSP70, GAPDH, Hprt; p above 0.05 = not significant, not ‘the same’.",
+     "kind": "method"
+    }
+   ]
+  }
+ ]
+}

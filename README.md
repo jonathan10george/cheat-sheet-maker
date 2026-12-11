@@ -1,0 +1,85 @@
+# exam-reference-sheet
+
+A Claude skill that makes the one page or index card you're allowed to bring into an exam, **in one shot**. Send one message with your exam rules and notes, and get back a finished sheet: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source.
+
+<p>
+<a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="49%" alt="Bio final reference sheet, side 1"></a>
+<a href="examples/stats-final/stats-final.pdf"><img src="examples/stats-final/stats-final-side1.png" width="49%" alt="Stats final reference sheet, side 1"></a>
+</p>
+
+*Two real sheets made with this skill: a Bio ### final and a Stats ### final (click for the two-sided PDFs).*
+
+## Quick start
+
+1. **Get the skill.** Download `exam-reference-sheet.zip` from [Releases](../../releases).
+2. **Add it to Claude.** On claude.ai (Pro, Max, Team or Enterprise), go to Settings > Capabilities, turn on **Code execution and file creation**, then under Skills choose **Upload skill** and pick the zip.
+3. **Ask in one message.** Attach your notes and say the rules, and it builds the whole sheet without stopping:
+
+   > Make me a cheat sheet for my Econ 101 midterm. One letter page, both sides, typed, no minimum font. AI help is allowed and I can share my course files. I'm weakest on elasticity. My notes and graded quizzes are attached.
+
+   Leave a rule out and it asks one short question first.
+
+4. **Print it** at actual size (100%), two-sided. Want a change? Say what to cut or add and it rebuilds.
+
+## What to give it
+
+- **The exam rules:** how many pages or cards, one side or both, typed or handwritten, any minimum font size.
+- **Your material:** notes, and if your course allows sharing them with an AI tool, slides and graded exams or quizzes.
+- **Your weak spots:** say what you keep getting wrong, or let it find them in your graded work and study chats (below).
+
+It never copies exam questions, and if the sheet must be handwritten it makes a larger copy for you to write out.
+
+## Optional: use your study chats
+
+Your past study sessions show what confused you. Claude reads only the chats you pick.
+
+**ChatGPT or Claude history**
+
+1. Export it. In ChatGPT: Settings > Data controls > Export data. In Claude: Settings > Privacy > Export data. A download link arrives by email.
+2. Unzip it and upload `conversations.json` to your sheet chat.
+3. Tell Claude a few course words and when you started studying. It lists the matching chats, and you pick which to use.
+
+**Any other AI (Gemini, Copilot, Perplexity and others)**
+
+Paste this prompt at the end of each chat where you studied, then paste the reply into your sheet chat. Add your course files only if your course allows sharing them with an AI tool; until you confirm that, cut heading 7 (MATERIALS) down to the file names before you paste the reply.
+
+```text
+I'm making an exam reference sheet for my exam from this conversation. Go back through this ENTIRE chat, including any files or screenshots I shared, and write a study dossier. Report only what actually happened here. Do not teach anything new, and do not leave things out to keep it short. If a graded exam or quiz question came up, state the rule it tested; do not copy the question.
+
+1. EXAM: the course, which exam, the date if I said it, what it covers, and any rules I mentioned (pages allowed, sides, typed or handwritten, formula sheet, calculator).
+2. TOPICS COVERED: in course order, each topic with the key facts, numbers, formulas, definitions, steps and diagrams you explained.
+3. WHERE I STRUGGLED: every time I got something wrong, asked about the same thing more than once, said I was confused, or needed it explained a second way. For each one give the topic, what I said or answered (quote me), the correct answer in one line, and how many times it came up.
+4. TRAPS: wrong answers I chose or almost chose, and the one rule that tells the right answer from the wrong one.
+5. METHODS: every procedure I practiced (how to solve, draw, read or calculate something), as short numbered steps.
+6. SOLID: topics I clearly already knew, so they only need a one-line reminder.
+7. MATERIALS: every file, screenshot or link I shared, and what was in it.
+8. CONFIDENCE: each topic rated 1 to 5 for how well I seem to know it, with one line of evidence from this chat.
+
+Use these eight numbered headings, plain text, no tables, and no summary at the end.
+```
+
+## How much usage it takes
+
+Measured on one real one-shot run: a two-sided 3x5 card from about 13 KB of notes, with Claude Opus 5.5. It took about 7 minutes and 5 builds to fit, with no questions asked.
+
+- **On claude.ai:** you need Pro or higher. One sheet is one normal working session. Building several big sheets back to back can hit Pro's usage limit, so Max helps around finals.
+- **With API credits** (Claude Code with an API key): that card cost about **$2** (2.7M tokens read, mostly cached, and 41K written). A full two-sided letter page with slides, graded work and chats does more reading and fitting, so budget about **$5 per sheet** (an estimate, not measured).
+
+## Claude Code
+
+Copy the `exam-reference-sheet` folder into `~/.claude/skills/`. Your computer also needs LibreOffice and `pip install pypdf`.
+
+<details>
+<summary><b>For developers</b></summary>
+
+- `exam-reference-sheet/`: the skill (`SKILL.md`, `references/`, `scripts/`, fonts, a sample course).
+- Build: `python3 exam-reference-sheet/scripts/build_sheet.py exam-reference-sheet/assets/examples/sample-course.json --out build`. Exit codes: 0 fits, 1 over, 2 content error, 3 LibreOffice or PDF problem, 4 figure problem, 5 bug.
+- Read a chat export: `python3 exam-reference-sheet/scripts/chat_export.py conversations.json --list --grep "elasticity" --since 2026-11-01`, then `--ids 4,9 --out study-chats.md`.
+- Tests: `cd tests && python3 -I -m unittest discover -s . -p 'test_*.py'` (full builds need LibreOffice and pypdf).
+- Package: `python3 -I package_zip.py exam-reference-sheet dist`. Status and open items: `BUILD-STATUS.md`.
+
+</details>
+
+## License
+
+The fonts (EB Garamond, Liberation Sans) are under the SIL Open Font License. The code has no license yet, so all rights are reserved.

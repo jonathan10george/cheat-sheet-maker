@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 187 104" width="187" height="104" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+  <rect x="0" y="0" width="187" height="104" fill="#ffffff"/>
+  <defs>
+    <marker id="ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0,0.8 L9.5,5 L0,9.2 z" fill="#1a1a1a"/>
+    </marker>
+  </defs>
+  <text x="2" y="8" font-size="7" font-weight="700" fill="#1a1a1a">Demand rises <tspan font-weight="400">(curve shifts right)</tspan></text>
+  <line x1="22" y1="96" x2="22" y2="14" stroke="#1a1a1a" stroke-width="0.8" marker-end="url(#ak)"/>
+  <line x1="22" y1="96" x2="122" y2="96" stroke="#1a1a1a" stroke-width="0.8" marker-end="url(#ak)"/>
+  <text x="14" y="20" font-size="6" fill="#1a1a1a" text-anchor="middle">P</text>
+  <text x="118" y="103" font-size="6" fill="#1a1a1a" text-anchor="middle">Q</text>
+  <line x1="30" y1="88" x2="106" y2="22" stroke="#2f6fd0" stroke-width="1.4"/>
+  <text x="108" y="22" font-size="6" font-weight="700" fill="#2f6fd0">S</text>
+  <line x1="30" y1="26" x2="96" y2="90" stroke="#8a8a8a" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="30" y="23" font-size="6" font-weight="700" fill="#8a8a8a" text-anchor="middle">D1</text>
+  <line x1="50" y1="26" x2="116" y2="90" stroke="#c62828" stroke-width="1.4"/>
+  <text x="50" y="23" font-size="6" font-weight="700" fill="#c62828" text-anchor="middle">D2</text>
+  <line x1="22" y1="57.5" x2="63" y2="57.5" stroke="#8a8a8a" stroke-width="0.6" stroke-dasharray="1.5 1.5"/>
+  <line x1="22" y1="49" x2="73" y2="49" stroke="#c62828" stroke-width="0.6" stroke-dasharray="1.5 1.5"/>
+  <circle cx="63" cy="57.5" r="1.8" fill="#8a8a8a"/>
+  <circle cx="73" cy="49" r="1.8" fill="#c62828"/>
+  <text x="128" y="44" font-size="6" fill="#1a1a1a">New point:</text>
+  <text x="128" y="52" font-size="6" font-weight="700" fill="#c62828">P up, Q up</text>
+  <text x="128" y="64" font-size="6" fill="#1a1a1a">Move along S,</text>
+  <text x="128" y="72" font-size="6" fill="#1a1a1a">not a shift of S</text>
+</svg>

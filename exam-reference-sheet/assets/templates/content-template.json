@@ -1,0 +1,34 @@
+{
+ "_help": "Set rules to the exam's, keep only as many sides as it allows, replace every [bracketed] text, then delete this key. Schema: references/content-schema.md.",
+ "format": "exam-reference-sheet/1",
+ "title": "[COURSE] [EXAM]",
+ "doc_title": "[Course] [exam] reference sheet",
+ "rules": {"paper": "letter", "sides_allowed": 2, "mode": "typed", "min_font_pt": null},
+ "units": [
+  {"id": "u0", "name": "Exam habits", "color": "gray", "legend": false},
+  {"id": "u1", "name": "[Unit 1]", "color": "yellow"},
+  {"id": "u2", "name": "[Unit 2]", "color": "green"},
+  {"id": "u3", "name": "[Unit 3]", "color": "blue"}
+ ],
+ "sides": [
+  {"label": "SIDE 1", "subtitle": "[Lessons 1 to 12]",
+   "blocks": [
+    {"type": "section", "title": "Read first", "short": "Read first", "tag": "all", "unit": "u0"},
+    {"type": "table", "widths": [0.55, 0.45], "unit": "u0", "source": "[course outline]",
+     "rows": [["The question shows…", "Go to"], ["[a cue in the question]", "[topic] → 2"]]},
+    {"type": "section", "title": "[First topic]", "short": "[Topic]", "tag": "[L1 to 3]", "unit": "u1"},
+    {"type": "item", "label": "[Key idea]", "text": "[the rule in the course’s words, with **answer words** in bold]", "source": "[Lecture 1, slide 4]"},
+    {"type": "item", "kind": "trap", "label": "[The mistake]", "text": "[the rule that tells right from wrong]", "source": "[graded quiz 1]"},
+    {"type": "item", "kind": "method", "keep_lines": true, "label": "[How to solve it]", "text": "1 [step] 2 [step] 3 [step]", "source": "[Lecture 2, slide 9]"},
+    {"type": "rows", "rows": ["[What you see] → **[the answer]**"], "source": "[Lecture 3, slide 2]"},
+    {"type": "box", "text": "[The one rule to remember for this section]", "source": "[Lecture 3]"}
+   ]},
+  {"label": "SIDE 2", "subtitle": "[Lessons 13 to 24]",
+   "blocks": [
+    {"type": "section", "title": "[Next topic]", "short": "[Topic]", "tag": "[L13 14]", "unit": "u2"},
+    {"type": "item", "label": "[Key idea]", "text": "[the rule]", "source": "[Lecture 13, slide 2]"},
+    {"type": "section", "title": "[Last topic]", "short": "[Topic]", "tag": "[L20 to 24]", "unit": "u3"},
+    {"type": "item", "label": "[Key idea]", "text": "[the rule]", "source": "[Lecture 20, slide 5]"}
+   ]}
+ ]
+}
