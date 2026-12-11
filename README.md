@@ -1,6 +1,6 @@
 # cheat-sheet-maker
 
-A Claude skill that makes the one-page cheat sheet you're allowed to bring into an exam, **in one shot**. Send one message with your exam rules and notes, and get back a finished sheet: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source.
+**Tired of AI slop notes?** Next time you have to make a one-page cheat sheet, try this Claude skill. It reads your AI study chats (even ones from ChatGPT, Gemini and other AIs) along with your lecture slides and past tests, finds your weak spots, and builds the whole sheet **in one shot**: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source. And it's cheap: about $2.40 a sheet ([details](#how-much-usage-it-takes)).
 
 <p>
 <a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="49%" alt="Bio final reference sheet, side 1"></a>
