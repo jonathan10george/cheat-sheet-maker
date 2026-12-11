@@ -4,7 +4,7 @@ A Claude skill that makes the one-page cheat sheet you're allowed to bring into 
 
 <p>
 <a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="49%" alt="Bio final reference sheet, side 1"></a>
-<a href="examples/stats-final/stats-final.pdf"><img src="examples/stats-final/stats-final-side1.png" width="49%" alt="Stats final reference sheet, side 1"></a>
+<a href="examples/stats-final/stats-final.pdf"><img src="examples/stats-final/stats-final-side2.png" width="49%" alt="Stats final reference sheet, side 2"></a>
 </p>
 
 *Two real sheets made with this skill: a Bio ### final and a Stats ### final (click for the two-sided PDFs).*
