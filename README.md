@@ -60,10 +60,10 @@ Use these eight numbered headings, plain text, no tables, and no summary at the 
 
 ## How much usage it takes
 
-Measured on one real one-shot run: a two-sided 3x5 card from about 13 KB of notes, with Claude Opus 5.5. It took about 7 minutes and 5 builds to fit, with no questions asked.
+Measured on one real one-shot run: one US Letter sheet, front and back, from about 13 KB of notes, with Claude Opus 5.5. It took about 7 minutes and 8 builds to fit, with no questions asked.
 
-- **On claude.ai:** you need Pro or higher. One sheet is one normal working session. Building several big sheets back to back can hit Pro's usage limit, so Max helps around finals.
-- **With API credits** (Claude Code with an API key): that card cost about **$2** (2.7M tokens read, mostly cached, and 41K written). A full two-sided letter page with slides, graded work and chats does more reading and fitting, so budget about **$5 per sheet** (an estimate, not measured).
+- **On claude.ai:** you need Pro or higher. One sheet is one normal working session. Building several sheets back to back can hit Pro's usage limit, so Max helps around finals.
+- **With API credits** (Claude Code with an API key): that sheet cost about **$2.40** (3.2M tokens read, mostly cached, and 44K written). More material to read, such as slides, graded work and chats, costs more, so keep about **$5** of credit per sheet to be safe.
 
 ## Claude Code
 
