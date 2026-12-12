@@ -9,6 +9,12 @@
 
 *Two real sheets made with this skill: a Bio ### final and a Stats ### final (click for the two-sided PDFs).*
 
+## First review
+
+<img src="docs/first-review.png" width="340" alt="Text messages from a friend: What type of mad man are u. How'd u make this skill. Its a beast">
+
+*From a friend who downloaded it.*
+
 ## Quick start
 
 1. **Get the skill.** [Download exam-reference-sheet.zip](https://github.com/jonathan10george/cheat-sheet-maker/releases/latest/download/exam-reference-sheet.zip) (always the newest version).
