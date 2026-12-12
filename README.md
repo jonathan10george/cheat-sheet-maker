@@ -8,7 +8,7 @@
 <a href="examples/math-final/math-final.pdf"><img src="examples/math-final/math-final-side1.png" width="32%" alt="Math final reference sheet, side 1"></a>
 </p>
 
-*Three real sheets made with this skill: a Bio ### final, a Stats ### final and a Math ### final (click for the two-sided PDFs).*
+*Three real sheets made with this skill: Bio ### final, Stats ### final and Math ### final (click for the two-sided PDFs).*
 
 ## What fellow Duke students are saying
 
