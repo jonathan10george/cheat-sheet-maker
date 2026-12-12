@@ -3,17 +3,21 @@
 **Tired of AI slop notes?** Next time you have to make a one-page cheat sheet, try this Claude skill. It reads your AI study chats (even ones from ChatGPT, Gemini and other AIs) along with your lecture slides and past tests, finds your weak spots, and builds the whole sheet **in one shot**: fitted to the exact space, with your weakest topics given the most room and every line tagged with its source. And it's cheap: about $2.40 a sheet ([details](#how-much-usage-it-takes)).
 
 <p>
-<a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="49%" alt="Bio final reference sheet, side 1"></a>
-<a href="examples/stats-final/stats-final.pdf"><img src="examples/stats-final/stats-final-side2.png" width="49%" alt="Stats final reference sheet, side 2"></a>
+<a href="examples/bio-final/bio-final.pdf"><img src="examples/bio-final/bio-final-side1.png" width="32%" alt="Bio final reference sheet, side 1"></a>
+<a href="examples/stats-final/stats-final.pdf"><img src="examples/stats-final/stats-final-side2.png" width="32%" alt="Stats final reference sheet, side 2"></a>
+<a href="examples/math-final/math-final.pdf"><img src="examples/math-final/math-final-side1.png" width="32%" alt="Math final reference sheet, side 1"></a>
 </p>
 
-*Two real sheets made with this skill: a Bio ### final and a Stats ### final (click for the two-sided PDFs).*
+*Three real sheets made with this skill: a Bio ### final, a Stats ### final and a Math ### final (click for the two-sided PDFs).*
 
 ## What fellow Duke students are saying
 
+<p>
 <img src="docs/first-review.png" width="340" alt="Text messages from a friend: What type of mad man are u. How'd u make this skill. Its a beast">
+<img src="docs/second-review.png" width="130" alt="Text message: Patent this">
+</p>
 
-*From a Duke student who tried it.*
+*From Duke students who tried it.*
 
 ## Quick start
 
