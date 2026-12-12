@@ -9,11 +9,11 @@
 
 *Two real sheets made with this skill: a Bio ### final and a Stats ### final (click for the two-sided PDFs).*
 
-## First review
+## What fellow Duke students are saying
 
 <img src="docs/first-review.png" width="340" alt="Text messages from a friend: What type of mad man are u. How'd u make this skill. Its a beast">
 
-*From a friend who downloaded it.*
+*From a Duke student who tried it.*
 
 ## Quick start
 
