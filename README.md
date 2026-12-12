@@ -17,8 +17,6 @@
 <img src="docs/second-review.png" width="130" alt="Text message: Patent this">
 </p>
 
-*From Duke students who tried it.*
-
 ## Quick start
 
 1. **Get the skill.** [Download exam-reference-sheet.zip](https://github.com/jonathan10george/cheat-sheet-maker/releases/latest/download/exam-reference-sheet.zip) (always the newest version).
